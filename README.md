@@ -6,4 +6,4 @@
 <details>
  <summary>　　　　　　　♡</summary>
 
-　⠀Cool spam fllw/alt acc's　⠀[@puppsona](https://github.com/puppsona) [@checkpatients](https://github.com/checkpatients) [@partykillersduo](https://github.com/partykillersduo) [@nyancatduo](https://github.com/nyancatduo)  [@antoneIIi](https://github.com/antoneIIi) [@lovely-soul](https://github.com/lovely-soul) [@endersmileduo](https://github.com/endersmileduo)
+　⠀Cool spam fllw/alt acc's　⠀[@OA-002-DIOD4](https://github.com/OA-002-DIOD4) [@checkpatients](https://github.com/checkpatients) [@partykillersduo](https://github.com/partykillersduo) [@nyancatduo](https://github.com/nyancatduo)  [@antoneIIi](https://github.com/antoneIIi) [@lovely-soul](https://github.com/lovely-soul) [@endersmileduo](https://github.com/endersmileduo)
